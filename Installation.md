@@ -17,6 +17,9 @@ For now wxGo can only compile on 64-bit Windows, Linux and Mac OS X, and compili
 ## Using msys2
 
 - Download [msys2](https://msys2.github.io)
+- Installing Go 1.6+ from official site
+  + Go in msys2 repo is too old
+- `ln -s C:/Go/bin/go.exe /usr/bin/go.exe`
 
 # Linux & Mac OS X
 
