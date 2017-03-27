@@ -37,6 +37,8 @@ NOTE: The new version of MinGW packages in MSYS2 has [a bug](https://github.com/
 
 The detailed steps may vary according to the distribution that you are using.
 
+By default, wxGo on Linux is built with wxgtk3 backend. Especially for Linux 64-bit systems (currently), a gtk2 backend could be selected - which is more mature for now - using parameters `-tags gtk2`, i.e. `go get -x -tags gtk2 github.com/dontpanic92/wxGo/wx`.
+
 ### Distribution-Specific Guide
 
 #### Debian 8 64-bit
