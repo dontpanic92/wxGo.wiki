@@ -4,6 +4,7 @@ Welcome to the wxGo wiki!
 
 - [Installation Guide](https://github.com/dontpanic92/wxGo/wiki/Installation-Guide)
 - [Memory Management](https://github.com/dontpanic92/wxGo/wiki/Memory-Management)
+- [Available Go Tags](https://github.com/dontpanic92/wxGo/wiki/Available-Go-Tags)
 
 ## FAQ
 
