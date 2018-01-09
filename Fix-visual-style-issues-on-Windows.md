@@ -1,4 +1,4 @@
-On Windows, you may find that wxGo programs look ugly - they are using the classic Windows98-like style. Also, if you are using a HiDPI monitor, they also look blurry. In the following screenshot, the left one has the visual issues, and the right one renders normally on Windows 10 with 125% DPI scale.
+On Windows, you may find that wxGo programs look ugly - they are using the classic Windows98-like style. Also, if you are using a HiDPI monitor, they also look blurry. In the following screenshot, the left one has the visual issues, and the right one renders correctly on Windows 10 with 125% DPI scale.
 
 ![classic, blurry vs modern](https://github.com/dontpanic92/wxGo/blob/gh-pages/windows_controls.png)
 
