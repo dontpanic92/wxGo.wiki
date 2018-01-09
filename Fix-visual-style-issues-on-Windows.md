@@ -41,7 +41,7 @@ In order to make the manifest take effect, we have to use some tools to embed th
 
 [`mt.exe`](https://msdn.microsoft.com/en-us/library/windows/desktop/aa375649(v=vs.85).aspx) is a tool that distributed with Windows SDK. On my PC, it is at `C:\Program Files (x86)\Windows Kits\10\bin\10.0.15063.0\x64`.
 
-Run `"C:\Program Files (x86)\Windows Kits\10\bin\10.0.16299.0\x64\mt.exe" -manifest your_program.exe.manifest -outputresource:your_program.exe`
+Run `"C:\Program Files (x86)\Windows Kits\10\bin\10.0.16299.0\x64\mt.exe" -manifest your_program.exe.manifest -outputresource:your_program.exe` to embed the manifest into your binary.
 
 **Option 2: use `rsrc`**
 
