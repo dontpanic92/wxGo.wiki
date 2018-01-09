@@ -10,9 +10,13 @@ Welcome to the wxGo wiki!
 
 ### Windows
 
-#### Why my `.exe` is so large?
+#### Why my program is so large?
 
-`ld.exe` in all of the MinGW versions that I have tested does not work fine with `-s` option when compiling wxGo. On Linux and Mac, `-s` option is added by default in the `setup_*.go` and can be removed.
+`ld.exe` in all of the MinGW versions that I have tested does not work fine with `-s` option when compiling wxGo. This option will strip debug symbols to reduce the size of binaries. On Linux and Mac, `-s` option is added by default in the `setup_*.go`.
+
+#### Why my program looks so ugly, and blurry on HiDPI monitors?
+
+See [Fix visual style issues on Windows](https://github.com/dontpanic92/wxGo/wiki/Fix-visual-style-issues-on-Windows).
 
 ### Linux
 
