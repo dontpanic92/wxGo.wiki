@@ -14,14 +14,14 @@ For now wxGo can only compile on 64-bit Windows, Linux and Mac OS X, and compili
   + Add paths
 - `go get -x github.com/dontpanic92/wxGo/wx`
 
-### <del>Using MSYS2</del>
+### Using MSYS2
 
-- <del>Download [msys2](https://msys2.github.io)</del>
-- <del>Installing Go 1.6+ from official site</del>
-  + <del>Go in msys2 repo is too old</del>
-- <del>`ln -s C:/Go/bin/go.exe /usr/bin/go.exe`</del>
-
-NOTE: The new version of MinGW packages in MSYS2 has [a bug](https://github.com/Alexpux/MINGW-packages/issues/1761) and failing to compile wxWidgets. wxGo is also affected.
+- Download [msys2](https://msys2.github.io)
+- Install mingw-w64
+- Installing Go 1.6+ from official site
+  + Go in msys2 repo is too old
+- `ln -s C:/Go/bin/go.exe /usr/bin/go.exe`
+- `go get -x github.com/dontpanic92/wxGo/wx`
 
 # Mac OS X
 
